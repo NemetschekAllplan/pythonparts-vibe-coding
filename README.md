@@ -66,16 +66,22 @@ Choose your AI coding assistant:
 <details>
 <summary>VS Code with GitHub Copilot</summary>
 
-1. Paste this link in your browser:
+1. Install [Git](https://git-scm.com/install/) if it is not already installed. On Windows, you can use winget:
 
-```txt
-vscode://chat-plugin/install?source=NemetschekAllplan%2Fpythonparts-vibe-coding&plugin=pythonparts-2027
-```
+   ```sh
+   winget install --id Git.Git -e
+   ```
 
-2. Confirm the installation of the plugin.
-3. In the chat, run `/pythonparts-mcp-setup` and enter your Std and Usr paths.
+2. Paste this link in your browser:
 
-**Alternatively:**
+   ```txt
+   vscode://chat-plugin/install?source=NemetschekAllplan%2Fpythonparts-vibe-coding&plugin=pythonparts-2027
+   ```
+
+3. Confirm the installation of the plugin.
+4. In the chat, run `/pythonparts-mcp-setup` and enter your Std and Usr paths.
+
+**Alternatively, after installing Git:**
 
 1. In the VS Code command input (**Ctrl+Shift+P** or **Cmd+Shift+P** on macOS), type **Chat: Manage Plugin Marketplaces**
 2. Select **Add Marketplace...**
