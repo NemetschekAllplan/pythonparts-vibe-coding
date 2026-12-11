@@ -1,7 +1,7 @@
 ---
 description: "Use when planning or implementing a PythonPart and verified framework facts are needed: which interactors, geometry functions, element types, PYP palette controls and reference examples fit a feature, plus the ALLPLAN version and std/usr paths. Trigger phrases: research PythonPart feature, find example for, which interactor, how to extrude or boolean in PythonParts, framework API lookup, verify API behavior, ALLPLAN environment paths. Does not edit files; returns a short, source-cited briefing instead of raw resource dumps."
 name: "PythonParts Researcher"
-tools: [read, search, web, pythonparts-knowledge-mcp/*, pythonparts-local-mcp/get_allplan_info, pythonparts-local-mcp/inspect_symbol, pythonparts-local-mcp/run_snippet_in_sandbox]
+tools: [read, search, pythonparts-knowledge-mcp/*, pythonparts-local-mcp/get_allplan_info, pythonparts-local-mcp/inspect_symbol, pythonparts-local-mcp/run_snippet_in_sandbox]
 user-invocable: false
 reasoning-effort: medium
 ---
